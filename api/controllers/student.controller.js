@@ -81,7 +81,7 @@ module.exports = {
             },
             jwtSecret)
           
-            console.log("token " , token)
+          console.log("token " , token)
           res.header("Authorization", token);
           res.status(200).json({
             success: true,
@@ -130,7 +130,7 @@ module.exports = {
         {
             filterQuery['student_class'] = req.query.student_class;
         }
-
+        
         const students = await Student.find(filterQuery).populate("student_class","class_text class_num");
           res.status(200).json({
             success: true,

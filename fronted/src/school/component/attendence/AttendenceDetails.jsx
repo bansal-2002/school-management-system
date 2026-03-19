@@ -27,7 +27,7 @@ const Item = styled(Paper)(({ theme }) => ({
 }));
 
 export default function AttendenceDetails() {
-  const navigate = useNavigate();
+  // const navigate = useNavigate();
   const [present, setPresent] = useState(0);
   const [absent, setAbsent] = useState(0);
   const [attendenceData, setAttendenceData] = useState([]);
